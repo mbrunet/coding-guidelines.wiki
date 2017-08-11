@@ -1,0 +1,49 @@
+# Introduction
+## Purpose
+The purpose of this document is to provide programming guidelines to the Program (). These guidelines include coding guidelines and best practices for implementation of common development tasks, such as exception handling, database access, unit testing and logging.
+
+## Intended Audience
+This document is intended for developers who are already familiar with Java programming patterns and principles.
+
+## Requirements Traceability
+In order to ensure that each requirement is implemented and to provide full requirements traceability, developers will need to insert the requirements number in the source code comments. Inserting the requirements number in the source code is essential in ensuring that the developers did not forget to develop a system requirement while making it much easier to find where each requirement is implemented.
+
+## Reference Documentation
+
+
+Document	Description
+AEP Stage 1 Solution Architecture	Overview of the AE Program and an explanation of how the future solution architecture will support and address the business areas.
+AEP Bridging Solution – Business Context	High level overview of Bridging Solution.
+AEP Bridging Toolkit – Requirements and Functional specs	Detailed requirements and specification document
+AEP Data Bridging Console Wire frames	Detailed UI mock-ups and requirements.
+AEP Bridging Toolkit – Analysis and Design	Design and Analysis models for the Bridging Toolkit
+Sun Java Code conventions	http://java.sun.com/docs/codeconv/html/CodeConvTOC.doc.html
+
+|===
+|Shortcut |Purpose
+
+|kbd:[F11]
+|Toggle fullscreen
+
+|kbd:[Ctrl+T]
+|Open a new tab
+
+|kbd:[Ctrl+Shift+N]
+|New incognito window
+
+|kbd:[\ ]
+|Used to escape characters
+
+|kbd:[Ctrl+\]]
+|Jump to keyword
+
+|kbd:[Ctrl + +]
+|Increase zoom
+|===
+Apache MyFaces	http://java.sun.com/javaee/javaserverfaces/
+http://myfaces.apache.org/
+RichFaces	http://www.jboss.org/richfaces
+The Spring Framework - Reference Documentation	http://static.springframework.org/spring/docs/2.5.x/reference/index.html
+EclipseLink	http://www.eclipse.org/eclipselink/
+Version Control with Subversion	http://svnbook.red-bean.com/
+Apache Maven	http://maven.apache.org/
