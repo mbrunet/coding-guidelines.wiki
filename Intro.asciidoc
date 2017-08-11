@@ -10,40 +10,19 @@ In order to ensure that each requirement is implemented and to provide full requ
 
 ## Reference Documentation
 
+|===
+|Document |Description
 
-Document	Description
-AEP Stage 1 Solution Architecture	Overview of the AE Program and an explanation of how the future solution architecture will support and address the business areas.
-AEP Bridging Solution – Business Context	High level overview of Bridging Solution.
-AEP Bridging Toolkit – Requirements and Functional specs	Detailed requirements and specification document
-AEP Data Bridging Console Wire frames	Detailed UI mock-ups and requirements.
-AEP Bridging Toolkit – Analysis and Design	Design and Analysis models for the Bridging Toolkit
-Sun Java Code conventions	http://java.sun.com/docs/codeconv/html/CodeConvTOC.doc.html
+|Solution Architecture
+|Overview of the Program and an explanation of how the solution architecture will support and address the business areas.
+
+|Spring Framework
+|Reference documentation for the spring framework
+
+| Git (Version Control)
+| https://git-scm.com/
+
+|Apache Maven
+|http://maven.apache.org/
 
 |===
-|Shortcut |Purpose
-
-|kbd:[F11]
-|Toggle fullscreen
-
-|kbd:[Ctrl+T]
-|Open a new tab
-
-|kbd:[Ctrl+Shift+N]
-|New incognito window
-
-|kbd:[\ ]
-|Used to escape characters
-
-|kbd:[Ctrl+\]]
-|Jump to keyword
-
-|kbd:[Ctrl + +]
-|Increase zoom
-|===
-Apache MyFaces	http://java.sun.com/javaee/javaserverfaces/
-http://myfaces.apache.org/
-RichFaces	http://www.jboss.org/richfaces
-The Spring Framework - Reference Documentation	http://static.springframework.org/spring/docs/2.5.x/reference/index.html
-EclipseLink	http://www.eclipse.org/eclipselink/
-Version Control with Subversion	http://svnbook.red-bean.com/
-Apache Maven	http://maven.apache.org/
